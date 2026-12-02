@@ -1,14 +1,22 @@
 # Option B wiring
 
-How [Option-B-DFR0559-wiring.png](Option-B-DFR0559-wiring.png) is connected. This is the no-solder power path: the Bunker Hill light’s one solar panel and a single 3.7 V cell feed a DFRobot DFR0559, and that board powers the radio over USB. The construction steps in [BUILD.md](BUILD.md) solder the light’s cell to the XIAO instead. Use one of those power paths, not both.
+How [Option-B-DFR0559-wiring.png](Option-B-DFR0559-wiring.png) is connected. This build removes the Bunker Hill light’s charge board and replaces it with a DFRobot DFR0559. The light’s one solar panel and its 3.7 V, 1200 mAh cell stay. The DFR0559 charges that cell and powers the radio over USB.
+
+[BUILD.md](BUILD.md) describes the other path, which keeps the factory charger and solders the cell to the XIAO. Once the DFR0559 is installed, the factory charger must not remain connected to the panel or the cell.
 
 The module in the center of the drawing is a photograph of the real DFR0559 V1.1.
 
+## Remove the factory charger
+
+Take every panel lead and battery lead off the old board. Leave the LED and the motion sensor disconnected. The old board does not stay wired to the panel or the cell.
+
 ## Power
 
-The panel’s positive lead lands on the left **SOLAR IN** screw. The negative lead lands on the right screw. That input is for a 5–6 V panel. Measure this panel in full sun before connecting it. The open-circuit voltage has to stay under 6.5 V, or the charger can be damaged.
+The panel’s positive lead lands on the left **SOLAR IN** screw. The negative lead lands on the right screw. That input is for a 5–6 V panel. Measure this panel alone in full sun before connecting it. The open-circuit voltage has to stay under 6.5 V, or the charger can be damaged.
 
-The cell’s positive lead lands on the top **BAT IN** screw. The negative lead lands on the bottom screw. The white JST plug beside that terminal is the same battery connection. Use the screw terminal or the JST, not both.
+The cell unplugs from the light. The white socket on the DFR0559 is a JST PH2.0, and it is the same connection as the green **BAT IN** screws. The cell’s plug can go into that socket only when it is a PH2.0 and it seats fully. Positive has to match the top **BAT IN** screw, and negative the bottom screw. Measure that before connecting a live cell. Harbor Freight has used more than one board in this light, so the wire order on the light’s socket is not a guide for the DFR0559.
+
+If the plug does not seat fully, it is a different connector. Put the leads on the green screws instead: positive on the top screw, negative on the bottom screw. Use the white socket or the screws, not both.
 
 In sun, the board charges the cell. Day or night, **USB OUT** — the USB-A socket on the right — stays at 5 V. A USB-A to USB-C cable carries that power to the XIAO nRF52840, and the XIAO powers the Wio-SX1262.
 
