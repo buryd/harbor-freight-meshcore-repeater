@@ -1,6 +1,6 @@
 # Harbor Freight MeshCore Repeater — Construction
 
-Build the repeater on the bench, then move the working radio into the solar light. Parts are listed in [BOM.md](BOM.md). The no-solder solar wiring in the diagram is explained in [WIRING.md](WIRING.md).
+Build the repeater on the bench, then move the working radio into the solar light. Parts are listed in [BOM.md](BOM.md). The no-solder build in [WIRING.md](WIRING.md) removes the light’s charge board and replaces it with a DFR0559.
 
 ## Video
 
