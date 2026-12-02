@@ -3,26 +3,16 @@
   <text x="780" y="40" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#161616">Option B: No-Solder USB Power and External Antenna</text>
   <text x="780" y="66" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#444">Center module is a photo of the real DFR0559 V1.1. USB OUT on the right powers the radio.</text>
 
-  <!-- Panels -->
-  <g font-family="Segoe UI, Arial, sans-serif">
-    <g transform="translate(28,100)">
-      <rect width="118" height="86" rx="3" fill="#163a66" stroke="#0e243f" stroke-width="2"/>
-      <g stroke="#8fb4d6" stroke-width="1">
-        <path d="M15 0 V86 M30 0 V86 M45 0 V86 M60 0 V86 M75 0 V86 M90 0 V86 M105 0 V86"/>
-        <path d="M0 14 H118 M0 28 H118 M0 43 H118 M0 57 H118 M0 72 H118"/>
-      </g>
-      <text x="59" y="108" text-anchor="middle" font-size="13" font-weight="650" fill="#161616">Harbor Freight panel</text>
-      <text x="59" y="124" text-anchor="middle" font-size="12" fill="#333">5–6 V</text>
+  <!-- The Bunker Hill light has one panel. -->
+  <g font-family="Segoe UI, Arial, sans-serif" transform="translate(28,100)">
+    <rect width="118" height="86" rx="3" fill="#163a66" stroke="#0e243f" stroke-width="2"/>
+    <g stroke="#8fb4d6" stroke-width="1">
+      <path d="M15 0 V86 M30 0 V86 M45 0 V86 M60 0 V86 M75 0 V86 M90 0 V86 M105 0 V86"/>
+      <path d="M0 14 H118 M0 28 H118 M0 43 H118 M0 57 H118 M0 72 H118"/>
     </g>
-    <g transform="translate(28,250)">
-      <rect width="118" height="86" rx="3" fill="#163a66" stroke="#0e243f" stroke-width="2"/>
-      <g stroke="#8fb4d6" stroke-width="1">
-        <path d="M15 0 V86 M30 0 V86 M45 0 V86 M60 0 V86 M75 0 V86 M90 0 V86 M105 0 V86"/>
-        <path d="M0 14 H118 M0 28 H118 M0 43 H118 M0 57 H118 M0 72 H118"/>
-      </g>
-      <text x="59" y="108" text-anchor="middle" font-size="13" font-weight="650" fill="#161616">Harbor Freight panel</text>
-      <text x="59" y="124" text-anchor="middle" font-size="12" fill="#333">5–6 V, in parallel</text>
-    </g>
+    <text x="59" y="108" text-anchor="middle" font-size="13" font-weight="650" fill="#161616">Bunker Hill light</text>
+    <text x="59" y="124" text-anchor="middle" font-size="12" fill="#333">one solar panel</text>
+    <text x="59" y="140" text-anchor="middle" font-size="12" fill="#333">5–6 V</text>
   </g>
 
   <!-- 18650 -->
@@ -35,20 +25,11 @@
     <text x="58" y="186" text-anchor="middle" font-size="12" fill="#333">one cell</text>
   </g>
 
-  <!-- Panel buses. Drops onto the photo are drawn after the board image. -->
-  <path d="M146 140 H220" stroke="#d00000" stroke-width="3" fill="none"/>
-  <path d="M146 290 H220" stroke="#d00000" stroke-width="3" fill="none"/>
-  <circle cx="220" cy="140" r="4.5" fill="#d00000"/>
-  <circle cx="220" cy="290" r="4.5" fill="#d00000"/>
-  <path d="M220 140 V290" stroke="#d00000" stroke-width="3" fill="none"/>
-  <path d="M220 140 V96 H250" stroke="#d00000" stroke-width="3" fill="none"/>
-
-  <path d="M146 162 H270" stroke="#222" stroke-width="3" fill="none"/>
-  <path d="M146 312 H270" stroke="#222" stroke-width="3" fill="none"/>
-  <circle cx="270" cy="162" r="4.5" fill="#222"/>
-  <circle cx="270" cy="312" r="4.5" fill="#222"/>
-  <path d="M270 162 V312" stroke="#222" stroke-width="3" fill="none"/>
-  <path d="M270 162 V116 H300" stroke="#222" stroke-width="3" fill="none"/>
+  <!-- One panel: + and − leave the right edge, then drop onto the photo. -->
+  <path d="M146 140 H250" stroke="#d00000" stroke-width="3" fill="none"/>
+  <path d="M250 140 V96" stroke="#d00000" stroke-width="3" fill="none"/>
+  <path d="M146 162 H300" stroke="#222" stroke-width="3" fill="none"/>
+  <path d="M300 162 V116" stroke="#222" stroke-width="3" fill="none"/>
 
   <path d="M146 530 H330" stroke="#d00000" stroke-width="3" fill="none"/>
   <path d="M146 610 H350" stroke="#222" stroke-width="3" fill="none"/>
@@ -111,7 +92,7 @@
     <text x="44" y="750" font-size="13" fill="#7c2d12">SOLAR IN, top terminal: left screw +, right screw −.</text>
     <text x="44" y="770" font-size="13" fill="#7c2d12">BAT IN, left terminal: top screw +, bottom screw −.</text>
     <text x="44" y="790" font-size="13" fill="#7c2d12">The white JST is the same battery connection.</text>
-    <text x="44" y="810" font-size="13" fill="#7c2d12">Keep each panel under 6.5 V open-circuit.</text>
+    <text x="44" y="810" font-size="13" fill="#7c2d12">Keep that one panel under 6.5 V open-circuit.</text>
 
     <rect x="404" y="700" width="360" height="118" rx="6" fill="#fff7ed" stroke="#c2410c"/>
     <text x="420" y="726" font-size="14" font-weight="700" fill="#9a3412">No always-on switch</text>
