@@ -1,6 +1,6 @@
 # Option B wiring
 
-How [Option-B-DFR0559-wiring.png](Option-B-DFR0559-wiring.png) is connected. This build removes the Bunker Hill light’s lamp and its charge board. The light’s one solar panel and its 3.7 V, 1200 mAh cell stay. A DFRobot DFR0559 charges that cell. **USB OUT** feeds a RAK WisMesh 1W stack: a WisBlock base, a RAK3401, and a RAK13302.
+How [Option-B-DFR0559-wiring.png](Option-B-DFR0559-wiring.png) is connected. Parts are in [BOM-1W.md](BOM-1W.md). This build removes the Bunker Hill light’s lamp and its charge board. The light’s one solar panel and its 3.7 V, 1200 mAh cell stay. A DFRobot DFR0559 charges that cell. **USB OUT** feeds a RAK WisMesh 1W stack: a WisBlock base, a RAK3401, and a RAK13302.
 
 [BUILD.md](BUILD.md) describes the other path, which keeps the factory charger and solders the cell to the XIAO. Once the DFR0559 is installed, the factory charger must not remain connected to the panel or the cell.
 
