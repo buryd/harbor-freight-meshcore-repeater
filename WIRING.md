@@ -1,6 +1,6 @@
 # Option B wiring
 
-How [Option-B-DFR0559-wiring.png](Option-B-DFR0559-wiring.png) is connected. This build removes the Bunker Hill light’s charge board and replaces it with a DFRobot DFR0559. The light’s one solar panel and its 3.7 V, 1200 mAh cell stay. The DFR0559 charges that cell and powers the radio over USB.
+How [Option-B-DFR0559-wiring.png](Option-B-DFR0559-wiring.png) is connected. This build removes the Bunker Hill light’s lamp and its charge board. The light’s one solar panel and its 3.7 V, 1200 mAh cell stay. A DFRobot DFR0559 charges that cell. **USB OUT** feeds a RAK WisMesh 1W stack: a WisBlock base, a RAK3401, and a RAK13302.
 
 [BUILD.md](BUILD.md) describes the other path, which keeps the factory charger and solders the cell to the XIAO. Once the DFR0559 is installed, the factory charger must not remain connected to the panel or the cell.
 
@@ -8,7 +8,7 @@ The module in the center of the drawing is a photograph of the real DFR0559 V1.1
 
 ## Remove the factory charger
 
-Take every panel lead and battery lead off the old board. Leave the LED and the motion sensor disconnected. The old board does not stay wired to the panel or the cell.
+Take every panel lead and battery lead off the old board. Remove the LED and the motion sensor. The old board does not stay wired to the panel or the cell.
 
 ## Power
 
@@ -18,7 +18,7 @@ The cell unplugs from the light. The white socket on the DFR0559 is a JST PH2.0,
 
 If the plug does not seat fully, it is a different connector. Put the leads on the green screws instead: positive on the top screw, negative on the bottom screw. Use the white socket or the screws, not both.
 
-In sun, the board charges the cell. Day or night, **USB OUT** — the USB-A socket on the right — stays at 5 V. A USB-A to USB-C cable carries that power to the XIAO nRF52840, and the XIAO powers the Wio-SX1262.
+In sun, the board charges the cell. Day or night, **USB OUT** — the USB-A socket on the right — stays at 5 V. That 5 V goes to the plug on the bottom of the RAK13302. Use label code **002**, the external-5 V version. Match positive and negative on that plug before power is applied. The cell stays on the DFR0559. The WisBlock battery plug stays empty.
 
 ## Ports to leave alone
 
@@ -30,6 +30,6 @@ After the cell is connected, press **BOOT** once. Until that button is pressed, 
 
 ## Radio
 
-Flash and configure the XIAO from a computer before connecting it to the solar board. **USB OUT** is power only.
+Flash **RAK WisMesh 1W Booster (3401 + 13302)** as a repeater from a computer before connecting it to the solar board. **USB OUT** is power only. Use the USA preset and keep the output near 24 dBm. A 22 dBm setting on this board’s SX1262 is about 1 W at the antenna jack, above the US grant of about 24.6 dBm.
 
-The LoRa jack is the U.FL connector on the Wio-SX1262. The chip antenna on the XIAO is Bluetooth. A short pigtail runs from the U.FL jack to an SMA bulkhead in the housing wall, then to the 915 MHz fiberglass antenna outside. Screw the antenna on before the radio has power.
+The LoRa jack is the IPEX connector on the RAK13302. A short pigtail runs from that jack to an SMA bulkhead in the housing wall, then to the 915 MHz fiberglass antenna outside. Screw the antenna on before the radio has any power, including while it is being flashed.
